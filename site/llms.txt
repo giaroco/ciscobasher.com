@@ -1,0 +1,15 @@
+# Ciscobasher
+
+> Ciscobasher makes software for amateur astronomers: tools for controlling the Stellarium planetarium from a Stream Deck and for running an observatory from a phone. The products have no tracking and no ads, and each has its own privacy declaration.
+
+## Products
+
+- [StellariumDeck](https://marketplace.elgato.com/product/stellariumdeck-16c26236-cd98-48c6-b50d-c3d1c9b3293e): Stream Deck plugin that controls the free Stellarium planetarium: run time forward or backward, toggle sky overlays, zoom, center and track objects, run Stellarium scripts; supports Stream Deck+ dials. macOS and Windows, Stream Deck 7.1 or later.
+- [StellariumDeck Sky](https://marketplace.elgato.com/product/stellariumdeck-sky-ff0bf1cc-f4a9-4dcf-9dc9-3de1fa470451): Free Stream Deck icon pack of 135 astronomy key icons (Sun, Moon, planets, deep-sky objects, all 88 constellations, the zodiac, astronomical symbols) made to pair with StellariumDeck.
+- ObservatoryRC (coming soon): mobile app for iOS and Android that controls an observatory's telescope, dome and other equipment through ASCOM Alpaca servers. [Privacy declaration](https://ciscobasher.com/observatoryrc/privacy/)
+
+## Company
+
+- [Home page](https://ciscobasher.com/): overview of the company and its products
+- [Website privacy declaration](https://ciscobasher.com/privacy/): the website sets no cookies and does not track visitors
+- Contact: info@ciscobasher.com
