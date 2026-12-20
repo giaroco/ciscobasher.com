@@ -12,6 +12,10 @@ _Avoid_: App, project, tool
 The published statement of what personal data one Product collects and how it is handled. Each Product has its own.
 _Avoid_: Privacy policy, privacy notice, data statement
 
+**Website Privacy Declaration**:
+The published statement of what personal data the ciscobasher.com website itself handles. It is separate from any Product's Privacy Declaration.
+_Avoid_: Site privacy policy, cookie policy, cookie notice
+
 **Home Page**:
 The root page of ciscobasher.com that introduces the company and lists every Product.
 _Avoid_: Landing page, index, product page
