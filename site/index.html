@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
-<!-- When adding or changing a Product, also update site/llms.txt (and site/sitemap.xml for new pages). -->
+<!-- When adding or changing a Product, also update site/llms.txt (and site/sitemap.xml for new pages).
+     Product icons in site/products/ are copies from the product repos; copy them again when they change. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -45,7 +46,9 @@ h2{font-size:1.5rem;margin:0 0 1.5rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.25rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem;display:flex;flex-direction:column}
 .card h3{margin:0 0 .35rem;font-size:1.2rem;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
-.kind{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 .9rem}
+.kind{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0}
+.card-head{display:flex;align-items:flex-start;gap:1rem;margin:0 0 1rem}
+.card-head img{width:64px;height:64px;border-radius:14px;flex:none;box-shadow:0 0 0 1px var(--line)}
 .card p.desc{margin:0 0 1rem;color:#cdd1df}
 .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1.25rem;padding:0;list-style:none}
 .tags li{font-size:.8rem;padding:.15rem .55rem;border-radius:6px;background:var(--bg2);border:1px solid var(--line);color:var(--muted)}
@@ -83,8 +86,13 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;colo
       <div class="grid">
 
         <article class="card">
-          <h3>StellariumDeck</h3>
-          <p class="kind">Stream Deck plugin</p>
+          <div class="card-head">
+            <img src="/products/stellariumdeck.svg" alt="" width="64" height="64">
+            <div>
+              <h3>StellariumDeck</h3>
+              <p class="kind">Stream Deck plugin</p>
+            </div>
+          </div>
           <p class="desc">Control the free Stellarium planetarium from your Stream Deck: run time forward or backward, toggle sky overlays, zoom, center and track objects, and run Stellarium scripts. The Stream Deck+ dials add more controls.</p>
           <ul class="tags"><li>macOS</li><li>Windows</li><li>Stream Deck 7.1+</li></ul>
           <div class="links">
@@ -93,8 +101,13 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;colo
         </article>
 
         <article class="card">
-          <h3>StellariumDeck Sky <span class="badge">Free</span></h3>
-          <p class="kind">Stream Deck icon pack</p>
+          <div class="card-head">
+            <img src="/products/stellariumdeck-sky.png" alt="" width="64" height="64">
+            <div>
+              <h3>StellariumDeck Sky <span class="badge">Free</span></h3>
+              <p class="kind">Stream Deck icon pack</p>
+            </div>
+          </div>
           <p class="desc">135 astronomy key icons to pair with StellariumDeck: the Sun, the Moon, the planets, deep-sky objects, all 88 constellations, the zodiac and astronomical symbols.</p>
           <ul class="tags"><li>Stream Deck</li></ul>
           <div class="links">
@@ -103,8 +116,13 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;colo
         </article>
 
         <article class="card">
-          <h3>ObservatoryRC <span class="badge">Coming soon</span></h3>
-          <p class="kind">Mobile app</p>
+          <div class="card-head">
+            <img src="/products/observatoryrc.svg" alt="" width="64" height="64">
+            <div>
+              <h3>ObservatoryRC <span class="badge">Coming soon</span></h3>
+              <p class="kind">Mobile app</p>
+            </div>
+          </div>
           <p class="desc">Control your observatory from your phone. ObservatoryRC connects to your telescope, dome and other equipment through ASCOM Alpaca servers on your network.</p>
           <ul class="tags"><li>iOS</li><li>Android</li><li>ASCOM Alpaca</li></ul>
           <div class="links">

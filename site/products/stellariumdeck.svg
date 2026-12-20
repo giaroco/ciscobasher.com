@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+	<!-- Source of imgs/plugin/marketplace.png (256 px) and marketplace@2x.png (512 px). -->
+	<defs>
+		<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#050a1c" />
+			<stop offset="0.75" stop-color="#132a5c" />
+			<stop offset="1" stop-color="#2a4a86" />
+		</linearGradient>
+	</defs>
+	<rect width="512" height="512" fill="url(#sky)" />
+	<g fill="#ffffff" opacity="0.85">
+		<circle cx="70" cy="80" r="3" />
+		<circle cx="430" cy="60" r="2.5" />
+		<circle cx="455" cy="200" r="3" />
+		<circle cx="60" cy="260" r="2.5" />
+		<circle cx="300" cy="40" r="2" />
+		<circle cx="150" cy="300" r="2" />
+		<circle cx="380" cy="320" r="2.5" />
+	</g>
+	<g fill="none" stroke="#ffd166" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+		<polyline points="96,300 176,170 288,226 410,96" />
+	</g>
+	<g fill="#ffd166">
+		<circle cx="96" cy="300" r="20" />
+		<circle cx="176" cy="170" r="20" />
+		<circle cx="288" cy="226" r="20" />
+		<circle cx="410" cy="96" r="24" />
+	</g>
+	<path d="M0 512V420c60-30 120-44 180-40 50 3 80 22 130 20 70-3 130-40 202-30v142z" fill="#03060f" />
+</svg>
