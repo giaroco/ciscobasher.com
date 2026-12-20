@@ -6,7 +6,7 @@ How the ciscobasher.com pages look and how they are built, so a new page, or ano
 
 - **Night sky.** Dark only: near-black blue background, a soft blue glow at the top, faint stars. There is no light theme and no `prefers-color-scheme` switch.
 - **Red accent, used sparingly.** Red keeps an observer's night vision, so `--accent` marks only what matters: links, the main button, badges, the brand mark, a few rules. Large areas stay blue-black.
-- **Self-contained pages.** Each page is one HTML file with an inline `<style>`. Fonts are the system stack, icons are local files or inline SVG, and pages load nothing from other websites and run no scripts. The Website Privacy Declaration promises this, so a page that breaks it also breaks that promise.
+- **Self-contained pages.** Each page is one HTML file with an inline `<style>`. Fonts are the system stack, icons are local files or inline SVG, and pages load nothing from other websites and run no scripts. The Website Privacy Policy promises this, so a page that breaks it also breaks that promise.
 
 ## Colour tokens
 
@@ -121,7 +121,7 @@ The favicon (`site/favicon.svg`) is the same mark on a `#07090f` rounded square 
   </div>
   <p class="desc">One or two sentences.</p>
   <ul class="tags"><li>macOS</li><li>Windows</li></ul>
-  <div class="links"><a class="btn" href="…">Get it on …</a><a href="…">Privacy declaration</a></div>
+  <div class="links"><a class="btn" href="…">Get it on …</a><a href="…">Privacy policy</a></div>
 </article>
 ```
 ```css
@@ -157,7 +157,7 @@ Tags are facts (platforms, requirements), and badges are status ("Free", "Coming
 ## Page templates
 
 - **Home page**: header, hero, `#products` section with the card grid, "How we build" section, footer.
-- **Text page** (privacy declarations, legal text): narrow `42rem` wrapper, brand-only header, `h1` with a `.lead` paragraph (`1.1rem`, `--text-soft`), `h2` sections, `p,li` in `--text-soft`, `.updated` date (`.85rem`, `--muted`, `margin-top:2.5rem`), footer with "Back to Ciscobasher".
+- **Text page** (privacy policies, legal text): narrow `42rem` wrapper, brand-only header, `h1` with a `.lead` paragraph (`1.1rem`, `--text-soft`), `h2` sections, `p,li` in `--text-soft`, `.updated` date (`.85rem`, `--muted`, `margin-top:2.5rem`), footer with "Back to Ciscobasher".
 - **404 page**: centred stack: `404` in `--accent` (`.85rem`, letter-spacing `.2em`), `h1` "Lost in the dark", `--muted` sentence, `.btn`-style link home, small `--muted` underlined "Privacy" link.
 
 ## Checking a page
