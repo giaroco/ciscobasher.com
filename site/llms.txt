@@ -13,4 +13,4 @@
 
 - [Home page](https://ciscobasher.com/): overview of the company and its products
 - [Website privacy policy](https://ciscobasher.com/privacy/): the website sets no cookies and does not track visitors
-- Contact: info@ciscobasher.com
+- Contact: see the [Home page](https://ciscobasher.com/#contact)
