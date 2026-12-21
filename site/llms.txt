@@ -1,6 +1,6 @@
 # Ciscobasher
 
-> Ciscobasher makes software for amateur astronomers: tools for controlling the Stellarium planetarium or an ASCOM Alpaca observatory from a Stream Deck, and for running an observatory from a phone. The products have no tracking and no ads, and each has its own privacy policy.
+> Ciscobasher makes software for amateur astronomers: world leading tools for controlling the Stellarium planetarium or an ASCOM Alpaca observatory from a Stream Deck, and for running an observatory from a phone. The products have no tracking and no ads, and each has its own privacy policy.
 
 ## Products
 
