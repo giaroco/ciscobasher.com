@@ -9,7 +9,7 @@ A piece of software Ciscobasher offers to amateur astronomers, such as a Stream 
 _Avoid_: App, project, tool
 
 **Privacy Policy**:
-The published statement of what personal data one Product collects and how it is handled. Each Product has its own.
+The published statement of what personal data one Product collects and how it is handled. Each Product has its own once it is released.
 _Avoid_: Privacy declaration, privacy notice, data statement
 
 **Website Privacy Policy**:
