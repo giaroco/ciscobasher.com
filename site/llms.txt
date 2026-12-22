@@ -12,6 +12,7 @@
 ## Guides
 
 - [Connect your equipment with ASCOM Alpaca](https://ciscobasher.com/guides/ascom-alpaca/): setting up an Alpaca Server for AscomDeck and ObservatoryRC: equipment with built-in Alpaca, ASCOM Remote on Windows, the Alpaca Simulators, network, security and VPN access
+- [Connect StellariumDeck to Stellarium](https://ciscobasher.com/guides/stellarium-remote-control/): turning on Stellarium's Remote Control plugin and connecting StellariumDeck to it, Stellarium on another computer, security and troubleshooting
 
 ## Company
 

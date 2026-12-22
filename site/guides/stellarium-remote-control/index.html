@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect StellariumDeck to Stellarium – Ciscobasher</title>
+<meta name="description" content="How to turn on Stellarium's Remote Control plugin so StellariumDeck can control Stellarium from a Stream Deck: setup, connection, security and troubleshooting.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --bg:#07090f;--bg2:#0d1120;--card:#121729;--line:#232a44;--glow:#1b2450;
+  --text:#e6e8f0;--text-soft:#cdd1df;--muted:#9aa1b8;
+  --accent:#ff6b5b;--accent-soft:#ff6b5b22;--accent-line:#ff6b5b55;--on-accent:#1a0705;
+}
+html{background:var(--bg)}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:var(--text);
+  background:radial-gradient(ellipse at 70% -10%,var(--glow) 0%,transparent 55%),var(--bg);background-repeat:no-repeat}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header{padding:1.25rem 0}
+.brand{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;color:var(--text);text-decoration:none;font-size:1.1rem}
+.brand svg{width:28px;height:28px}
+h1{font-size:clamp(1.8rem,4vw,2.4rem);margin:2.5rem 0 1rem;line-height:1.2}
+.lead{font-size:1.1rem;color:var(--text-soft)}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+p,li{color:var(--text-soft)}
+ul,ol{padding-left:1.2rem}
+.updated{font-size:.85rem;color:var(--muted);margin-top:2.5rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/" aria-label="Ciscobasher home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#ff6b5b" stroke-width="2"/><circle cx="16" cy="16" r="3" fill="#ff6b5b"/><circle cx="24" cy="9" r="1.5" fill="#e6e8f0"/><circle cx="8" cy="22" r="1" fill="#e6e8f0"/></svg>
+      Ciscobasher
+    </a>
+  </header>
+
+  <main>
+    <h1>Connect StellariumDeck to Stellarium</h1>
+    <p class="lead">StellariumDeck controls Stellarium through Stellarium's built-in Remote Control plugin, which is off by default. This guide shows how to turn it on and connect StellariumDeck to it.</p>
+
+    <h2>What you need</h2>
+    <p>Stellarium, the free planetarium from <a href="https://stellarium.org">stellarium.org</a>, on the same computer as the Stream Deck app or on another computer on your network, and StellariumDeck installed in the Stream Deck app. The steps use the labels of current Stellarium versions; older versions may word them slightly differently.</p>
+
+    <h2>Turn on Remote Control</h2>
+    <ol>
+      <li>In Stellarium, open the <strong>Configuration</strong> window (F2) and go to the <strong>Plugins</strong> tab.</li>
+      <li>Select <strong>Remote Control</strong>, tick <strong>Load at startup</strong> and restart Stellarium.</li>
+      <li>Open the Plugins tab again, select Remote Control and click <strong>Configure</strong>.</li>
+      <li>Tick <strong>Server enabled</strong>, and <strong>Enable automatically on startup</strong> so you don't need to do this each time Stellarium starts.</li>
+      <li>Note the <strong>Port Number</strong>: 8090 unless you change it. If you do, click <strong>Restart server</strong>.</li>
+      <li>Click <strong>Save settings</strong>.</li>
+    </ol>
+
+    <h2>Check it</h2>
+    <p>On the Stellarium computer, open <a href="http://localhost:8090">http://localhost:8090</a> in a browser. Stellarium's own remote control page should appear.</p>
+
+    <h2>Connect StellariumDeck</h2>
+    <ol>
+      <li>Drag a <strong>Connection status</strong> key onto your Stream Deck. It shows <strong>Online</strong> once StellariumDeck reaches Stellarium.</li>
+      <li>In any StellariumDeck key's settings, open the <strong>Stellarium connection</strong> section, which all keys share.</li>
+      <li>Set <strong>Host</strong> to <code>localhost</code> if Stellarium runs on the same computer, <strong>Port</strong> to the Port Number from Stellarium, and <strong>Password</strong> only if you set one in Stellarium.</li>
+      <li>Click <strong>Test connection</strong>. It tells you whether the connection works, or what to fix.</li>
+    </ol>
+
+    <h2>Stellarium on another computer</h2>
+    <p>Set <strong>Host</strong> to the name or IP address of the computer Stellarium runs on. That computer's firewall must let in connections on the Remote Control port (TCP, 8090 by default).</p>
+
+    <h2>Security</h2>
+    <p>Once its server is on, Remote Control listens on all of the computer's network addresses, and it asks for no password by default: anyone on your network can then control Stellarium and run scripts in it. On a network you share, tick <strong>Access requires authentication</strong>, set a <strong>Password</strong> and enter the same one in StellariumDeck. As Stellarium itself warns, the password is sent over plain HTTP, which is not encrypted.</p>
+    <p>Leave <strong>Enable CORS for the following origin</strong> off: StellariumDeck doesn't need it, and it lets websites control your Stellarium. Never forward the Remote Control port from your router to the internet.</p>
+
+    <h2>Keys that need other Stellarium plugins</h2>
+    <p>Some keys use other Stellarium plugins: Exoplanets, Meteor Showers, Satellites, Oculars (for the ocular view and Telrad sight) and Telescope Control (for the Telescope keys, with a telescope set up in it). If such a key shows a warning sign, load that plugin the same way: Configuration (F2), Plugins tab, select it, tick <strong>Load at startup</strong> and restart Stellarium.</p>
+
+    <h2>Troubleshooting</h2>
+    <ul>
+      <li><strong>The Connection status key shows Offline.</strong> Check that Stellarium is running with <strong>Server enabled</strong>, that Host and Port are right and, for another computer, that its firewall lets in the port.</li>
+      <li><strong>It shows Password?</strong> The password in StellariumDeck doesn't match the one in Stellarium's Remote Control settings.</li>
+      <li><strong>"Another program answers at this address".</strong> Something other than Stellarium uses that port. Check Host and Port.</li>
+    </ul>
+
+    <p class="updated">Last updated: 22 December 2026</p>
+  </main>
+
+  <footer><a href="/">Back to Ciscobasher</a></footer>
+</div>
+</body>
+</html>
