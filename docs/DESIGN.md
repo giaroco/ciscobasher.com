@@ -157,7 +157,7 @@ Tags are facts (platforms, requirements), and badges are status ("Free", "Coming
 ## Page templates
 
 - **Home page**: header, hero, `#products` section with the card grid, "How we build" section, footer.
-- **Text page** (privacy policies, legal text): narrow `42rem` wrapper, brand-only header, `h1` with a `.lead` paragraph (`1.1rem`, `--text-soft`), `h2` sections, `p,li` in `--text-soft`, `.updated` date (`.85rem`, `--muted`, `margin-top:2.5rem`), footer with "Back to Ciscobasher".
+- **Text page** (privacy policies, Guides, legal text): narrow `42rem` wrapper, brand-only header, `h1` with a `.lead` paragraph (`1.1rem`, `--text-soft`), `h2` sections, `p,li` in `--text-soft`, `ul,ol` indented `1.2rem`, `.updated` date (`.85rem`, `--muted`, `margin-top:2.5rem`), footer with "Back to Ciscobasher".
 - **404 page**: centred stack: `404` in `--accent` (`.85rem`, letter-spacing `.2em`), `h1` "Lost in the dark", `--muted` sentence, `.btn`-style link home, small `--muted` underlined "Privacy" link.
 
 ## Checking a page

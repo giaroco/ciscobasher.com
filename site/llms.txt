@@ -9,6 +9,10 @@
 - AscomDeck (coming soon): Stream Deck plugin that controls an ASCOM Alpaca observatory: mount, focuser, camera, filter wheel, rotator, dome, cover, power box, safety monitor and weather. Keys show the equipment's live state, risky actions need a hold to confirm, and session macros run the start and end of a night. macOS and Windows, Stream Deck 7.1 or later. [Privacy policy](https://ciscobasher.com/ascomdeck/privacy/)
 - ObservatoryRC (coming soon): mobile app for iOS and Android that controls an observatory's telescope, dome and other equipment through ASCOM Alpaca servers. [Privacy policy](https://ciscobasher.com/observatoryrc/privacy/)
 
+## Guides
+
+- [Connect your equipment with ASCOM Alpaca](https://ciscobasher.com/guides/ascom-alpaca/): setting up an Alpaca Server for AscomDeck and ObservatoryRC: equipment with built-in Alpaca, ASCOM Remote on Windows, the Alpaca Simulators, network, security and VPN access
+
 ## Company
 
 - [Home page](https://ciscobasher.com/): overview of the company and its products

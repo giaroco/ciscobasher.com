@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect your equipment with ASCOM Alpaca – Ciscobasher</title>
+<meta name="description" content="How to set up an ASCOM Alpaca server for AscomDeck and ObservatoryRC: equipment with built-in Alpaca, ASCOM Remote on Windows, the Alpaca Simulators, network and security.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --bg:#07090f;--bg2:#0d1120;--card:#121729;--line:#232a44;--glow:#1b2450;
+  --text:#e6e8f0;--text-soft:#cdd1df;--muted:#9aa1b8;
+  --accent:#ff6b5b;--accent-soft:#ff6b5b22;--accent-line:#ff6b5b55;--on-accent:#1a0705;
+}
+html{background:var(--bg)}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:var(--text);
+  background:radial-gradient(ellipse at 70% -10%,var(--glow) 0%,transparent 55%),var(--bg);background-repeat:no-repeat}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header{padding:1.25rem 0}
+.brand{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;color:var(--text);text-decoration:none;font-size:1.1rem}
+.brand svg{width:28px;height:28px}
+h1{font-size:clamp(1.8rem,4vw,2.4rem);margin:2.5rem 0 1rem;line-height:1.2}
+.lead{font-size:1.1rem;color:var(--text-soft)}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+p,li{color:var(--text-soft)}
+ul,ol{padding-left:1.2rem}
+.updated{font-size:.85rem;color:var(--muted);margin-top:2.5rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/" aria-label="Ciscobasher home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#ff6b5b" stroke-width="2"/><circle cx="16" cy="16" r="3" fill="#ff6b5b"/><circle cx="24" cy="9" r="1.5" fill="#e6e8f0"/><circle cx="8" cy="22" r="1" fill="#e6e8f0"/></svg>
+      Ciscobasher
+    </a>
+  </header>
+
+  <main>
+    <h1>Connect your equipment with ASCOM Alpaca</h1>
+    <p class="lead">AscomDeck and ObservatoryRC control your observatory through ASCOM Alpaca. This guide shows how to make your equipment available as an Alpaca Server, so they can reach it.</p>
+
+    <h2>What Alpaca is</h2>
+    <p>ASCOM Alpaca is an open standard for controlling astronomy equipment, such as mounts, focusers, cameras and domes, over the network. An Alpaca Server is a device or program that offers one or more pieces of equipment this way, at an address and port on your network. AscomDeck and ObservatoryRC connect to Alpaca Servers; they need no drivers on the computer or phone they run on.</p>
+    <p>There are two ways to get an Alpaca Server: equipment that has Alpaca built in, or ASCOM Remote, which offers the classic ASCOM drivers on a Windows PC over Alpaca.</p>
+
+    <h2>Equipment with Alpaca built in</h2>
+    <p>Many mounts, power boxes and other devices, and software such as INDIGO, are Alpaca Servers already and need nothing else. Switch them on, connect them to your network and note their address and port, which their manual or settings page gives.</p>
+
+    <h2>Windows drivers through ASCOM Remote</h2>
+    <p>If your equipment has classic ASCOM drivers for Windows, ASCOM Remote makes them available over Alpaca. On the observatory's Windows PC:</p>
+    <ol>
+      <li>Install the ASCOM Platform from <a href="https://ascom-standards.org">ascom-standards.org</a>, then the ASCOM drivers for your equipment.</li>
+      <li>Install ASCOM Remote from its <a href="https://github.com/ASCOMInitiative/ASCOMRemote/releases">releases page</a>, choosing the Remote Server component.</li>
+      <li>Start the Remote Server from the ASCOM Remote folder in the Start menu and press <strong>Setup</strong>.</li>
+      <li>On the device configuration tab, choose a <strong>Device Type</strong> and then its driver in the <strong>Device</strong> list for each piece of equipment. Use the driver's own <strong>Setup</strong> button to configure it, and leave unused device types set to None.</li>
+      <li>On the server configuration tab, set <strong>Server IP address</strong> to the PC's network address, or to <strong>All IP Addresses</strong>. It starts as localhost, which only programs on the same PC can reach.</li>
+      <li>Note the <strong>Server IP Port</strong>: 11111 unless you change it.</li>
+      <li>Tick <strong>Enable Alpaca Discovery and Management Interface</strong>, so our apps can find the server on your network.</li>
+      <li>Close Setup. The Remote Server lists the devices it offers and the address it listens on.</li>
+    </ol>
+
+    <h2>Trying it without equipment</h2>
+    <p>The <a href="https://github.com/ASCOMInitiative/ASCOM.Alpaca.Simulators/releases">ASCOM Alpaca Simulators</a> are an Alpaca Server that imitates a full observatory, with no hardware attached. They run on Windows, macOS, Linux and the Raspberry Pi. Download and start them, and they listen on port 32323 and open their settings page in your browser.</p>
+
+    <h2>Network</h2>
+    <p>Our apps find Alpaca Servers with Alpaca discovery: a broadcast on UDP port 32227 that only reaches the local network and does not cross routers or most VPNs. If a server is not found, enter its address and port by hand in the app.</p>
+    <p>The PC's firewall must let in the server's port (TCP, 11111 for ASCOM Remote) and, for discovery, UDP port 32227. On Windows, allow both in Windows Defender Firewall if the apps can't reach the server.</p>
+
+    <h2>Login and security</h2>
+    <p>Alpaca uses plain HTTP, which is not encrypted. ASCOM Remote has no login: anyone who can reach it on the network can control your equipment. Run it only on a network you trust.</p>
+    <p>Some other Alpaca Servers, such as the Alpaca Simulators, can ask for a username and password. Enter the same ones in AscomDeck or ObservatoryRC; they are sent with HTTP Basic authentication, which is not encrypted either.</p>
+
+    <h2>Away from the observatory</h2>
+    <p>To control the observatory from elsewhere, connect to its network through a VPN, such as WireGuard or Tailscale, and enter the server's address and port by hand, since discovery doesn't work over a VPN. Never forward Alpaca ports from your router to the internet: anyone could then control your equipment.</p>
+
+    <h2>Troubleshooting</h2>
+    <ul>
+      <li><strong>The app finds no server.</strong> Check that the server is running and on the same network, that discovery is on, and that the firewall lets in UDP port 32227. Otherwise, enter the address and port by hand.</li>
+      <li><strong>The server doesn't answer.</strong> Check the address and port, that ASCOM Remote isn't set to localhost, and that the firewall lets in the server's port.</li>
+      <li><strong>The server asks for a login, or refuses it.</strong> Enter the username and password the server is set up with.</li>
+      <li><strong>A device reports an error.</strong> Check in the driver's own setup that the equipment is switched on and connected to the PC.</li>
+    </ul>
+
+    <p class="updated">Last updated: 22 December 2026</p>
+  </main>
+
+  <footer><a href="/">Back to Ciscobasher</a></footer>
+</div>
+</body>
+</html>

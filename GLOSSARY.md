@@ -19,3 +19,11 @@ _Avoid_: Website privacy declaration, cookie policy, cookie notice
 **Home Page**:
 The root page of ciscobasher.com that introduces the company and lists every Product.
 _Avoid_: Landing page, index, product page
+
+**Guide**:
+A page on ciscobasher.com that explains how to set up something one or more Products rely on.
+_Avoid_: Installation page, tutorial, docs
+
+**Alpaca Server**:
+A network endpoint at the observatory that exposes one or more devices over the ASCOM Alpaca protocol, either built into the equipment or provided by software such as ASCOM Remote.
+_Avoid_: Remote, host, backend

@@ -43,4 +43,4 @@ The script only uploads. It never deletes, for two reasons:
 ## Further reading
 
 - [`docs/DESIGN.md`](docs/DESIGN.md): colour tokens, layout and components. Read it before you create or restyle a page.
-- [`GLOSSARY.md`](GLOSSARY.md): what Product, Privacy Policy, Website Privacy Policy and Home Page mean here.
+- [`GLOSSARY.md`](GLOSSARY.md): what Product, Privacy Policy, Website Privacy Policy, Home Page, Guide and Alpaca Server mean here.
