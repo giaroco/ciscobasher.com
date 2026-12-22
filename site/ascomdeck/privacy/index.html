@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AscomDeck privacy policy – Ciscobasher</title>
+<meta name="description" content="How the AscomDeck Stream Deck plugin handles personal data: no tracking, settings and logs stay on your computer.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --bg:#07090f;--bg2:#0d1120;--card:#121729;--line:#232a44;--glow:#1b2450;
+  --text:#e6e8f0;--text-soft:#cdd1df;--muted:#9aa1b8;
+  --accent:#ff6b5b;--accent-soft:#ff6b5b22;--accent-line:#ff6b5b55;--on-accent:#1a0705;
+}
+html{background:var(--bg)}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:var(--text);
+  background:radial-gradient(ellipse at 70% -10%,var(--glow) 0%,transparent 55%),var(--bg);background-repeat:no-repeat}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header{padding:1.25rem 0}
+.brand{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;color:var(--text);text-decoration:none;font-size:1.1rem}
+.brand svg{width:28px;height:28px}
+h1{font-size:clamp(1.8rem,4vw,2.4rem);margin:2.5rem 0 1rem;line-height:1.2}
+.lead{font-size:1.1rem;color:var(--text-soft)}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+p,li{color:var(--text-soft)}
+ul{padding-left:1.2rem}
+.updated{font-size:.85rem;color:var(--muted);margin-top:2.5rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/" aria-label="Ciscobasher home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#ff6b5b" stroke-width="2"/><circle cx="16" cy="16" r="3" fill="#ff6b5b"/><circle cx="24" cy="9" r="1.5" fill="#e6e8f0"/><circle cx="8" cy="22" r="1" fill="#e6e8f0"/></svg>
+      Ciscobasher
+    </a>
+  </header>
+
+  <main>
+    <h1>AscomDeck privacy policy</h1>
+    <p class="lead">AscomDeck is a Stream Deck plugin that controls an ASCOM Alpaca observatory. It does not track you, and what it stores stays on your computer. This page explains what it handles.</p>
+
+    <h2>Who is responsible</h2>
+    <p>Ciscobasher is responsible for AscomDeck. For questions about privacy, write to <a href="mailto:info@ciscobasher.com">info@ciscobasher.com</a>.</p>
+
+    <h2>What the plugin stores</h2>
+    <p>The plugin stores its settings in the Stream Deck app on your computer:</p>
+    <ul>
+      <li>the Alpaca servers you add, by host name or IP address, with the poll interval, temperature unit and access level;</li>
+      <li>if you set them, a username and password for servers that ask for a login;</li>
+      <li>the settings of each key, such as its device, which includes the server's address, and values such as a saved focuser position.</li>
+    </ul>
+    <p>The username and password are kept in the Stream Deck app's settings like the other values.</p>
+
+    <h2>Connections</h2>
+    <p>To find devices, the plugin sends an Alpaca discovery message to your local network when a settings page asks for the device list or you press Find devices. It then connects to the Alpaca servers it finds and to the ones you add, sends them the commands of your keys and reads back the devices' state.</p>
+    <p>These connections use plain HTTP, which is not encrypted. The username and password are sent, with HTTP Basic authentication, to any server that asks for a login, including one the plugin found on the network. Use them on networks you trust.</p>
+    <p>The plugin's settings pages in the Stream Deck app load a component library from sdpi-components.dev, which sees your IP address when a settings page opens. The plugin makes no other connections to the internet.</p>
+
+    <h2>Your location</h2>
+    <p>The plugin reads your mount's site latitude, longitude and elevation to work out where the planets and the Sun are. It uses them only while it runs and does not store or log them.</p>
+
+    <h2>Logs</h2>
+    <p>The plugin writes a log to the <code>logs</code> folder inside its plugin folder, to help when you report a problem. It contains server host names or IP addresses, settings changes, session steps and errors, but never the username or password. It keeps at most ten files and is never uploaded; you decide whether to send it to us.</p>
+
+    <h2>No tracking</h2>
+    <p>The plugin has no analytics, no advertising, no crash reporting and no update or licence checks. It sends nothing to Ciscobasher.</p>
+
+    <h2>Other software</h2>
+    <p>Your Alpaca servers and the Stream Deck app are separate software with their own privacy policies; the Stream Deck app, made by Elgato, keeps the plugin's settings. The Elgato Marketplace, where you get the plugin, has its own privacy policy too.</p>
+
+    <h2>Deleting your data</h2>
+    <p>Removing the plugin in the Stream Deck app deletes its folder, including the logs. The Stream Deck app keeps the plugin's settings; delete the plugin's keys to remove theirs.</p>
+    <p class="updated">Last updated: 22 December 2026</p>
+  </main>
+
+  <footer><a href="/">Back to Ciscobasher</a></footer>
+</div>
+</body>
+</html>
