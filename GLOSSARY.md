@@ -12,6 +12,10 @@ _Avoid_: App, project, tool
 A 3D-printable part Ciscobasher designed for astronomy equipment, such as a mount that holds a mini PC on a tripod leg. It is not a Product and has no Privacy Policy.
 _Avoid_: Product, print, STL, accessory
 
+**Parts List**:
+Everything needed to assemble one 3D Model: its printed parts and the hardware that joins them. The equipment it holds or attaches to is not part of it.
+_Avoid_: Bill of materials, BOM, shopping list
+
 **Privacy Policy**:
 The published statement of what personal data one Product collects and how it is handled. Each Product has its own by the time it is released.
 _Avoid_: Privacy declaration, privacy notice, data statement

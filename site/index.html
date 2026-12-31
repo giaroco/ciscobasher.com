@@ -68,6 +68,13 @@ h2{font-size:1.5rem;margin:0 0 1.5rem}
 .model .tags{margin-bottom:0}
 .model img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
 .thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.75rem}
+.parts summary{cursor:pointer;color:var(--accent);width:fit-content}
+.parts summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.parts table{border-collapse:collapse;width:100%;max-width:32rem;margin-top:.75rem;font-size:.95rem;color:var(--text-soft)}
+.parts th,.parts td{text-align:left;padding:.35rem .75rem .35rem 0;border-bottom:1px solid var(--line)}
+.parts th{font-size:.8rem;font-weight:600;color:var(--muted)}
+.parts tr>:first-child:not([colspan]){width:3.5rem}
+.parts p{margin:.75rem 0 0;font-size:.85rem;color:var(--muted)}
 .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
 .about div{border-left:2px solid var(--accent);padding-left:1rem}
 .about h3{margin:0 0 .3rem;font-size:1.05rem}
@@ -187,6 +194,27 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;colo
             <a href="/models/eq6-nuc-mount/rear-clamp.webp"><img src="/models/eq6-nuc-mount/rear-clamp.webp" alt="Rear clamp closed around the tube with four bolts" width="1600" height="1067" loading="lazy"></a>
             <a href="/models/eq6-nuc-mount/exploded.webp"><img src="/models/eq6-nuc-mount/exploded.webp" alt="Exploded view: rear clamp, liner, tube, plate, bolts and nuts" width="1600" height="1067" loading="lazy"></a>
           </div>
+          <details class="parts">
+            <summary>Parts list</summary>
+            <table>
+              <thead><tr><th scope="col">Qty</th><th scope="col">Part</th></tr></thead>
+              <tbody>
+              <tr><th colspan="2" scope="rowgroup">Printed</th></tr>
+              <tr><td>1</td><td>Plate</td></tr>
+              <tr><td>1</td><td>Rear clamp</td></tr>
+              </tbody>
+              <tbody>
+              <tr><th colspan="2" scope="rowgroup">Hardware</th></tr>
+              <tr><td>4</td><td>M5 × 30 mm socket head screw</td></tr>
+              <tr><td>4</td><td>M5 washer</td></tr>
+              <tr><td>4</td><td>M5 nut</td></tr>
+              <tr><td>4</td><td>M4 × 12 mm screw</td></tr>
+              <tr><td>4</td><td>M4 nut</td></tr>
+              <tr><td>2</td><td>Rubber liner strip, 1 mm thick</td></tr>
+              </tbody>
+            </table>
+            <p>Not in the list: the mini PC and the VESA bracket that comes with it.</p>
+          </details>
         </article>
 
         <article class="card model">
@@ -203,8 +231,28 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;colo
             <a href="/models/nuc-pier-adapter/on-pier.webp"><img src="/models/nuc-pier-adapter/on-pier.webp" alt="Saddle plate bolted to the pier, without a mini PC" width="1600" height="1067" loading="lazy"></a>
             <a href="/models/nuc-pier-adapter/detail.webp"><img src="/models/nuc-pier-adapter/detail.webp" alt="Close-up of the two bolts and the inner clamp in the pier window" width="1600" height="1067" loading="lazy"></a>
             <a href="/models/nuc-pier-adapter/printed-parts.webp"><img src="/models/nuc-pier-adapter/printed-parts.webp" alt="The two printed parts: saddle plate and inner clamp" width="1600" height="1067" loading="lazy"></a>
-            <a href="/models/nuc-pier-adapter/exploded.webp"><img src="/models/nuc-pier-adapter/exploded.webp" alt="Exploded view: inner clamp, saddle plate, bolts, VESA plate and mini PC" width="1600" height="1067" loading="lazy"></a>
+            <a href="/models/nuc-pier-adapter/exploded.webp"><img src="/models/nuc-pier-adapter/exploded.webp" alt="Exploded view: inner clamp, saddle plate, screws, washers, nuts, VESA plate and mini PC" width="1600" height="1067" loading="lazy"></a>
           </div>
+          <details class="parts">
+            <summary>Parts list</summary>
+            <table>
+              <thead><tr><th scope="col">Qty</th><th scope="col">Part</th></tr></thead>
+              <tbody>
+              <tr><th colspan="2" scope="rowgroup">Printed</th></tr>
+              <tr><td>1</td><td>Saddle plate</td></tr>
+              <tr><td>1</td><td>Inner clamp</td></tr>
+              </tbody>
+              <tbody>
+              <tr><th colspan="2" scope="rowgroup">Hardware</th></tr>
+              <tr><td>2</td><td>M6 × 40 mm button head screw</td></tr>
+              <tr><td>4</td><td>M6 large washer, 18 mm diameter</td></tr>
+              <tr><td>2</td><td>M6 nut</td></tr>
+              <tr><td>4</td><td>M4 × 12 mm button head screw</td></tr>
+              <tr><td>4</td><td>M4 nut</td></tr>
+              </tbody>
+            </table>
+            <p>Not in the list: the mini PC and the VESA bracket that comes with it.</p>
+          </details>
         </article>
 
       </div>

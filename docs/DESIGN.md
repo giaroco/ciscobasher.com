@@ -149,6 +149,15 @@ A full-width `.card.model` for each 3D Model, stacked in `.models`: one large le
     </div>
   </div>
   <div class="thumbs"><!-- same <a><img></a> for each other picture --></div>
+  <details class="parts">
+    <summary>Parts list</summary>
+    <table>
+      <thead><tr><th scope="col">Qty</th><th scope="col">Part</th></tr></thead>
+      <tbody><tr><th colspan="2" scope="rowgroup">Printed</th></tr><tr><td>1</td><td>Plate</td></tr></tbody>
+      <tbody><tr><th colspan="2" scope="rowgroup">Hardware</th></tr><tr><td>4</td><td>M5 nut</td></tr></tbody>
+    </table>
+    <p>What the list leaves out.</p>
+  </details>
 </article>
 ```
 ```css
@@ -160,8 +169,15 @@ A full-width `.card.model` for each 3D Model, stacked in `.models`: one large le
 .model .tags{margin-bottom:0}
 .model img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
 .thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.75rem}
+.parts summary{cursor:pointer;color:var(--accent);width:fit-content}
+.parts summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.parts table{border-collapse:collapse;width:100%;max-width:32rem;margin-top:.75rem;font-size:.95rem;color:var(--text-soft)}
+.parts th,.parts td{text-align:left;padding:.35rem .75rem .35rem 0;border-bottom:1px solid var(--line)}
+.parts th{font-size:.8rem;font-weight:600;color:var(--muted)}
+.parts tr>:first-child:not([colspan]){width:3.5rem}
+.parts p{margin:.75rem 0 0;font-size:.85rem;color:var(--muted)}
 ```
-Pictures are 1600 × 1067 WebP files in `site/models/NAME/`. The lead picture shows the part in use.
+Pictures are 1600 × 1067 WebP files in `site/models/NAME/`. The lead picture shows the part in use. The Parts List is a native `<details>`, closed by default, so it needs no script.
 
 ### Tag, badge, button
 ```css
