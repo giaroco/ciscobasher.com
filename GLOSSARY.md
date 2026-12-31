@@ -9,7 +9,7 @@ A piece of software Ciscobasher offers to amateur astronomers, such as a Stream 
 _Avoid_: App, project, tool
 
 **3D Model**:
-A 3D-printable part Ciscobasher designed for astronomy equipment, such as a mount that holds a mini PC on a tripod leg. It is not a Product and has no Privacy Policy.
+A 3D-printable part Ciscobasher designed for astronomy equipment, such as a mount that holds a mini PC on a tripod leg or a counterweight shaft. It is not a Product and has no Privacy Policy.
 _Avoid_: Product, print, STL, accessory
 
 **Parts List**:

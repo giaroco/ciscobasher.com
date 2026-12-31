@@ -177,7 +177,7 @@ A full-width `.card.model` for each 3D Model, stacked in `.models`: one large le
 .parts tr>:first-child:not([colspan]){width:3.5rem}
 .parts p{margin:.75rem 0 0;font-size:.85rem;color:var(--muted)}
 ```
-Pictures are 1600 × 1067 WebP files in `site/models/NAME/`. The lead picture shows the part in use. The Parts List is a native `<details>`, closed by default, so it needs no script.
+Pictures are 1600 × 1067 WebP files in `site/models/NAME/`. A transparent background is fine: the card shows through. The lead picture shows the part in use. The Parts List is a native `<details>`, closed by default, so it needs no script.
 
 ### Tag, badge, button
 ```css
