@@ -1,6 +1,6 @@
 # Ciscobasher
 
-> Ciscobasher makes software for amateur astronomers: world leading tools for controlling the Stellarium planetarium or an ASCOM Alpaca observatory from a Stream Deck, and for running an observatory from a phone. The products have no tracking and no ads, and each has its own privacy policy.
+> Ciscobasher makes software for amateur astronomers: world leading tools for controlling the Stellarium planetarium or an ASCOM Alpaca observatory from a Stream Deck, and for running an observatory from a phone. It also designs 3D-printable mounts for mini PCs. The products have no tracking and no ads, and each has its own privacy policy.
 
 ## Products
 
@@ -9,6 +9,11 @@
 - AscomDeck (coming soon): Stream Deck plugin that controls an ASCOM Alpaca observatory: mount, focuser, camera, filter wheel, rotator, dome, cover, power box, safety monitor and weather. Keys show the equipment's live state, risky actions need a hold to confirm, and session macros run the start and end of a night. macOS and Windows, Stream Deck 7.1 or later. [Privacy policy](https://ciscobasher.com/ascomdeck/privacy/)
 - ObservatoryRC (coming soon): mobile app for iOS and Android that controls an observatory's telescope, dome and other equipment through ASCOM Alpaca servers. [Privacy policy](https://ciscobasher.com/observatoryrc/privacy/)
 
+## 3D models
+
+- [EQ6 NUC Mount](https://ciscobasher.com/#models): 3D-printable mount that puts a NUC or similar mini PC on a tripod leg of a Sky-Watcher EQ6. Two printed parts bolt around the leg with a liner in between; VESA 75 and VESA 100 hole patterns
+- [NUC Pier Adapter](https://ciscobasher.com/#models): 3D-printable mount that holds a NUC or similar mini PC on the side of an MLAstro P-200 pier. A saddle plate and an inner clamp grip the pier through its upper window, without drilling
+
 ## Guides
 
 - [Connect your equipment with ASCOM Alpaca](https://ciscobasher.com/guides/ascom-alpaca/): setting up an Alpaca Server for AscomDeck and ObservatoryRC: equipment with built-in Alpaca, ASCOM Remote on Windows, the Alpaca Simulators, network, security and VPN access
@@ -16,6 +21,6 @@
 
 ## Company
 
-- [Home page](https://ciscobasher.com/): overview of the company and its products
+- [Home page](https://ciscobasher.com/): overview of the company, its products and its 3D models
 - [Website privacy policy](https://ciscobasher.com/privacy/): the website sets no cookies and does not track visitors
 - Contact: see the [Home page](https://ciscobasher.com/#contact)

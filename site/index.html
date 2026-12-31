@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <!-- When adding or changing a Product, also update site/llms.txt (and site/sitemap.xml for new pages).
-     Product icons in site/products/ are copies from the product repos; copy them again when they change. -->
+     Product icons in site/products/ are copies from the product repos; copy them again when they change.
+     3D Models are not Products: their pictures are in site/models/, and changes also go into site/llms.txt. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ciscobasher – Software for amateur astronomers</title>
-<meta name="description" content="Ciscobasher makes software for amateur astronomers: StellariumDeck, StellariumDeck Sky, AscomDeck and ObservatoryRC.">
+<meta name="description" content="Ciscobasher makes software for amateur astronomers: StellariumDeck, StellariumDeck Sky, AscomDeck and ObservatoryRC, plus 3D-printable mounts for mini PCs.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 :root{
@@ -32,10 +33,11 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;l
 a{color:var(--accent)}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 .wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
-header.top{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 0}
+header.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.25rem;padding:1.25rem 0}
+header.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
 .brand{display:flex;align-items:center;gap:.6rem;font-weight:700;letter-spacing:.02em;color:var(--text);text-decoration:none;font-size:1.1rem}
 .brand svg{width:28px;height:28px}
-header.top nav a{color:var(--muted);text-decoration:none;margin-left:1.25rem;font-size:.95rem}
+header.top nav a{color:var(--muted);text-decoration:none;white-space:nowrap;font-size:.95rem}
 header.top nav a:hover{color:var(--text)}
 .hero{padding:5rem 0 4rem}
 .hero h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.15;margin:0 0 1rem;max-width:18ch}
@@ -58,6 +60,14 @@ h2{font-size:1.5rem;margin:0 0 1.5rem}
 .btn{display:inline-block;padding:.5rem .95rem;border-radius:8px;background:var(--accent);color:var(--on-accent);font-weight:600;text-decoration:none}
 .btn:hover{filter:brightness(1.1)}
 .muted{color:var(--muted)}
+.intro{color:var(--muted);margin:-1rem 0 1.5rem}
+.models{display:grid;gap:1.25rem}
+.model{gap:1.25rem}
+.model-main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:1.25rem 1.5rem;align-items:center}
+.model .kind{margin-bottom:1rem}
+.model .tags{margin-bottom:0}
+.model img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.75rem}
 .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
 .about div{border-left:2px solid var(--accent);padding-left:1rem}
 .about h3{margin:0 0 .3rem;font-size:1.05rem}
@@ -72,13 +82,13 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;colo
       <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#ff6b5b" stroke-width="2"/><circle cx="16" cy="16" r="3" fill="#ff6b5b"/><circle cx="24" cy="9" r="1.5" fill="#e6e8f0"/><circle cx="8" cy="22" r="1" fill="#e6e8f0"/></svg>
       Ciscobasher
     </a>
-    <nav><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+    <nav><a href="#products">Products</a><a href="#models">3D models</a><a href="#contact">Contact</a></nav>
   </header>
 
   <main>
     <div class="hero">
       <h1>Software for amateur astronomers</h1>
-      <p>Ciscobasher makes tools for people who spend their nights under the stars: controlling a planetarium or a whole observatory from a Stream Deck, or running a backyard observatory from a phone.</p>
+      <p>Ciscobasher makes tools for people who spend their nights under the stars: controlling a planetarium or a whole observatory from a Stream Deck, or running a backyard observatory from a phone. We also design 3D-printable mounts that hold a mini PC on your equipment.</p>
       <p class="note"><span class="dot" aria-hidden="true"></span>No tracking, no ads. Every product has its own privacy policy.</p>
     </div>
 
@@ -150,6 +160,50 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:2rem 0 3rem;colo
             <span class="muted">Coming soon to the App Store and Google Play</span>
             <a href="/observatoryrc/privacy/">Privacy policy</a>
             <a href="/guides/ascom-alpaca/">ASCOM Alpaca setup guide</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="models" aria-labelledby="models-h">
+      <h2 id="models-h">3D models</h2>
+      <p class="intro">Parts we designed to mount a mini PC on astronomy equipment. The pictures are computer renders.</p>
+      <div class="models">
+
+        <article class="card model">
+          <div class="model-main">
+            <a href="/models/eq6-nuc-mount/in-use.webp"><img src="/models/eq6-nuc-mount/in-use.webp" alt="EQ6 NUC Mount holding a mini PC on a tripod leg" width="1600" height="1067" loading="lazy"></a>
+            <div>
+              <h3>EQ6 NUC Mount</h3>
+              <p class="kind">3D-printable mount</p>
+              <p class="desc">Puts a NUC or similar mini PC on a tripod leg of your Sky-Watcher EQ6. Two printed parts bolt around the leg with a liner in between, and the plate takes VESA 75 and VESA 100 hole patterns.</p>
+              <ul class="tags"><li>Sky-Watcher EQ6</li><li>VESA 75 / 100</li><li>2 printed parts</li></ul>
+            </div>
+          </div>
+          <div class="thumbs">
+            <a href="/models/eq6-nuc-mount/overview.webp"><img src="/models/eq6-nuc-mount/overview.webp" alt="EQ6 NUC Mount clamped to a tube, without a mini PC" width="1600" height="1067" loading="lazy"></a>
+            <a href="/models/eq6-nuc-mount/front.webp"><img src="/models/eq6-nuc-mount/front.webp" alt="Front of the mounting plate with its two square hole patterns" width="1600" height="1067" loading="lazy"></a>
+            <a href="/models/eq6-nuc-mount/rear-clamp.webp"><img src="/models/eq6-nuc-mount/rear-clamp.webp" alt="Rear clamp closed around the tube with four bolts" width="1600" height="1067" loading="lazy"></a>
+            <a href="/models/eq6-nuc-mount/exploded.webp"><img src="/models/eq6-nuc-mount/exploded.webp" alt="Exploded view: rear clamp, liner, tube, plate, bolts and nuts" width="1600" height="1067" loading="lazy"></a>
+          </div>
+        </article>
+
+        <article class="card model">
+          <div class="model-main">
+            <a href="/models/nuc-pier-adapter/mounted.webp"><img src="/models/nuc-pier-adapter/mounted.webp" alt="NUC Pier Adapter holding a mini PC on the side of a pier" width="1600" height="1067" loading="lazy"></a>
+            <div>
+              <h3>NUC Pier Adapter</h3>
+              <p class="kind">3D-printable mount</p>
+              <p class="desc">Holds a NUC or similar mini PC on the side of an MLAstro P-200 pier. The saddle plate follows the curve of the pier, and an inner clamp grips it through the pier's upper window, so the pier needs no drilling.</p>
+              <ul class="tags"><li>MLAstro P-200</li><li>NUC VESA plate</li><li>2 printed parts</li></ul>
+            </div>
+          </div>
+          <div class="thumbs">
+            <a href="/models/nuc-pier-adapter/on-pier.webp"><img src="/models/nuc-pier-adapter/on-pier.webp" alt="Saddle plate bolted to the pier, without a mini PC" width="1600" height="1067" loading="lazy"></a>
+            <a href="/models/nuc-pier-adapter/detail.webp"><img src="/models/nuc-pier-adapter/detail.webp" alt="Close-up of the two bolts and the inner clamp in the pier window" width="1600" height="1067" loading="lazy"></a>
+            <a href="/models/nuc-pier-adapter/printed-parts.webp"><img src="/models/nuc-pier-adapter/printed-parts.webp" alt="The two printed parts: saddle plate and inner clamp" width="1600" height="1067" loading="lazy"></a>
+            <a href="/models/nuc-pier-adapter/exploded.webp"><img src="/models/nuc-pier-adapter/exploded.webp" alt="Exploded view: inner clamp, saddle plate, bolts, VESA plate and mini PC" width="1600" height="1067" loading="lazy"></a>
           </div>
         </article>
 

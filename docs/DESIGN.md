@@ -103,7 +103,7 @@ The favicon (`site/favicon.svg`) is the same mark on a `#07090f` rounded square 
 ## Components
 
 ### Header
-`header.top{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 0}`: brand on the left, nav on the right. Nav links: `--muted`, no underline, `.95rem`, `margin-left:1.25rem`, `--text` on hover.
+`header.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.25rem;padding:1.25rem 0}`: brand on the left, nav on the right; on a phone the nav wraps below the brand. `header.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}`. Nav links: `--muted`, no underline, `.95rem`, `white-space:nowrap`, `--text` on hover.
 
 ### Hero
 `h1`, one `--muted` paragraph, then a status pill:
@@ -135,6 +135,34 @@ The favicon (`site/favicon.svg`) is the same mark on a `#07090f` rounded square 
 ```
 The icon is top-aligned so it stays put when a long name or badge wraps. `.links` uses `margin-top:auto`, which keeps the buttons of neighbouring cards on one line. Product icons are dark-blue squares; the 1px `--line` ring separates them from the card.
 
+### 3D Model card
+A full-width `.card.model` for each 3D Model, stacked in `.models`: one large lead picture beside the text, then the other pictures as a thumbnail row. Every picture links to its own full-size file, so no script is needed. The section's `.intro` line says that the pictures are renders.
+```html
+<article class="card model">
+  <div class="model-main">
+    <a href="/models/NAME/LEAD.webp"><img src="/models/NAME/LEAD.webp" alt="What it shows" width="1600" height="1067" loading="lazy"></a>
+    <div>
+      <h3>Name</h3>
+      <p class="kind">3D-printable mount</p>
+      <p class="desc">One or two sentences.</p>
+      <ul class="tags"><li>Fits this equipment</li></ul>
+    </div>
+  </div>
+  <div class="thumbs"><!-- same <a><img></a> for each other picture --></div>
+</article>
+```
+```css
+.intro{color:var(--muted);margin:-1rem 0 1.5rem}
+.models{display:grid;gap:1.25rem}
+.model{gap:1.25rem}
+.model-main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:1.25rem 1.5rem;align-items:center}
+.model .kind{margin-bottom:1rem}
+.model .tags{margin-bottom:0}
+.model img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.75rem}
+```
+Pictures are 1600 × 1067 WebP files in `site/models/NAME/`. The lead picture shows the part in use.
+
 ### Tag, badge, button
 ```css
 .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1.25rem;padding:0;list-style:none}
@@ -156,7 +184,7 @@ Tags are facts (platforms, requirements), and badges are status ("Free", "Coming
 
 ## Page templates
 
-- **Home page**: header, hero, `#products` section with the card grid, "How we build" section, footer.
+- **Home page**: header, hero, `#products` section with the card grid, `#models` section with the 3D Model cards, "How we build" section, footer.
 - **Text page** (privacy policies, Guides, legal text): narrow `42rem` wrapper, brand-only header, `h1` with a `.lead` paragraph (`1.1rem`, `--text-soft`), `h2` sections, `p,li` in `--text-soft`, `ul,ol` indented `1.2rem`, `.updated` date (`.85rem`, `--muted`, `margin-top:2.5rem`), footer with "Back to Ciscobasher".
 - **404 page**: centred stack: `404` in `--accent` (`.85rem`, letter-spacing `.2em`), `h1` "Lost in the dark", `--muted` sentence, `.btn`-style link home, small `--muted` underlined "Privacy" link.
 
