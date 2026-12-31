@@ -20,7 +20,7 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Upload site to Azure Storage
         env:
           AZURE_SAS_URL: ${{ secrets.AZURE_SAS_URL }}
